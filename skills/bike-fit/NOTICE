@@ -1,0 +1,4 @@
+assets/pose_landmarker_full.task is Google's MediaPipe Pose Landmarker model,
+distributed under the Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Source: https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+Everything else in this folder is under PolyForm Shield 1.0.0 (see LICENSE).
